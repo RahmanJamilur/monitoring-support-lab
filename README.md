@@ -2,7 +2,7 @@
 Linux log checks, HTTP/DNS notes, and incident triage practice
 
 
-## Cloud & Network Basics (4-Line Note)
+## Cloud & Network Basics
 - **DNS:** Domain name-ke IP address-e convert kore (e.g. app.example.com -> IP).
 - **HTTP Status:** 200 (OK), 401/403 (auth/permission), 404 (not found), 500/504 (server/gateway timeout).
 - **IAM:** Least privilege—jekhane jetuku dorkar, shudhu totukui access dewa.
